@@ -22,3 +22,13 @@ A privacy-first web application built with **Python**, **Flask**, **`pdfplumber`
    ```bash
    git clone https://github.com/Frankill-The-I/Credit-Report-Review.git
    cd Credit-Report-Review
+
+2. Create and activate a virtual environment, then install dependencies:
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   pip install flask pdfplumber reportlab
+
+3. Run the application:
+   python app.py
+
+4. Open http://localhost:5000 in your browser, upload two credit report PDFs (previous vs. current), and download the generated executive summary.
